@@ -1,0 +1,2 @@
+[console_scripts]
+scan_echo = lidar_perception.scan_echo:main

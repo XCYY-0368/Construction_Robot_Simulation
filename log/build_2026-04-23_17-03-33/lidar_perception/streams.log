@@ -1,0 +1,37 @@
+[0.637s] Invoking command in '/home/siyuanzhang/Construction_Robot/ros2_ws/src/lidar_perception': PYTHONPATH=/home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_perception build --build-base /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/build install --record /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/install.log --single-version-externally-managed install_data
+[0.783s] running egg_info
+[0.783s] creating ../../build/lidar_perception/lidar_perception.egg-info
+[0.792s] writing ../../build/lidar_perception/lidar_perception.egg-info/PKG-INFO
+[0.792s] writing dependency_links to ../../build/lidar_perception/lidar_perception.egg-info/dependency_links.txt
+[0.792s] writing entry points to ../../build/lidar_perception/lidar_perception.egg-info/entry_points.txt
+[0.792s] writing requirements to ../../build/lidar_perception/lidar_perception.egg-info/requires.txt
+[0.792s] writing top-level names to ../../build/lidar_perception/lidar_perception.egg-info/top_level.txt
+[0.793s] writing manifest file '../../build/lidar_perception/lidar_perception.egg-info/SOURCES.txt'
+[0.812s] reading manifest file '../../build/lidar_perception/lidar_perception.egg-info/SOURCES.txt'
+[0.812s] writing manifest file '../../build/lidar_perception/lidar_perception.egg-info/SOURCES.txt'
+[0.813s] running build
+[0.813s] running build_py
+[0.813s] creating /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/build
+[0.813s] creating /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/build/lib
+[0.813s] creating /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/build/lib/lidar_perception
+[0.813s] copying lidar_perception/__init__.py -> /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/build/lib/lidar_perception
+[0.813s] copying lidar_perception/scan_echo.py -> /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/build/lib/lidar_perception
+[0.814s] running install
+[0.818s] running install_lib
+[0.830s] creating /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/lib/python3.12/site-packages/lidar_perception
+[0.830s] copying /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/build/lib/lidar_perception/__init__.py -> /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/lib/python3.12/site-packages/lidar_perception
+[0.830s] copying /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/build/lib/lidar_perception/scan_echo.py -> /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/lib/python3.12/site-packages/lidar_perception
+[0.831s] byte-compiling /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/lib/python3.12/site-packages/lidar_perception/__init__.py to __init__.cpython-312.pyc
+[0.832s] byte-compiling /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/lib/python3.12/site-packages/lidar_perception/scan_echo.py to scan_echo.cpython-312.pyc
+[0.832s] running install_data
+[0.832s] creating /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/share/ament_index
+[0.832s] creating /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/share/ament_index/resource_index
+[0.832s] creating /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/share/ament_index/resource_index/packages
+[0.833s] copying resource/lidar_perception -> /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/share/ament_index/resource_index/packages
+[0.833s] copying package.xml -> /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/share/lidar_perception
+[0.833s] running install_egg_info
+[0.845s] Copying ../../build/lidar_perception/lidar_perception.egg-info to /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/lib/python3.12/site-packages/lidar_perception-0.0.0-py3.12.egg-info
+[0.846s] running install_scripts
+[0.915s] Installing scan_echo script to /home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/lib/lidar_perception
+[0.915s] writing list of installed files to '/home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/install.log'
+[0.934s] Invoked command in '/home/siyuanzhang/Construction_Robot/ros2_ws/src/lidar_perception' returned '0': PYTHONPATH=/home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar_perception build --build-base /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/build install --record /home/siyuanzhang/Construction_Robot/ros2_ws/build/lidar_perception/install.log --single-version-externally-managed install_data
