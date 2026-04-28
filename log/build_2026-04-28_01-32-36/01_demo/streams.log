@@ -1,0 +1,46 @@
+[0.010s] Invoking command in '/home/siyuanzhang/Construction_Robot/ros2_ws/build/01_demo': /usr/bin/cmake /home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo -DCMAKE_INSTALL_PREFIX=/home/siyuanzhang/Construction_Robot/ros2_ws/install/01_demo
+[0.083s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.312s] Error parsing '/home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo/package.xml':
+[2.127s] Traceback (most recent call last):
+[2.128s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 610, in parse_package_string
+[2.128s]     root = dom.parseString(data)
+[2.128s]            ^^^^^^^^^^^^^^^^^^^^^
+[2.128s]   File "/usr/lib/python3.12/xml/dom/minidom.py", line 1995, in parseString
+[2.128s]     return expatbuilder.parseString(string)
+[2.129s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2.129s]   File "/usr/lib/python3.12/xml/dom/expatbuilder.py", line 922, in parseString
+[2.129s]     return builder.parseString(string)
+[2.129s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2.129s]   File "/usr/lib/python3.12/xml/dom/expatbuilder.py", line 220, in parseString
+[2.129s]     parser.Parse(string, True)
+[2.129s] xml.parsers.expat.ExpatError: not well-formed (invalid token): line 3, column 16
+[2.129s] 
+[2.129s] During handling of the above exception, another exception occurred:
+[2.129s] 
+[2.129s] Traceback (most recent call last):
+[2.129s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>
+[2.130s]     main()
+[2.130s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main
+[2.130s]     raise e
+[2.130s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main
+[2.130s]     package = parse_package_string(
+[2.130s]               ^^^^^^^^^^^^^^^^^^^^^
+[2.130s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 612, in parse_package_string
+[2.130s]     raise InvalidPackage('The manifest contains invalid XML:\n%s' % ex, filename)
+[2.130s] catkin_pkg.package.InvalidPackage: Error(s) in package '/home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo/package.xml':
+[2.130s] The manifest contains invalid XML:
+[2.130s] not well-formed (invalid token): line 3, column 16
+[2.156s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[2.157s]   execute_process(/usr/bin/python3
+[2.157s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[2.157s]   /home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo/package.xml
+[2.157s]   /home/siyuanzhang/Construction_Robot/ros2_ws/build/01_demo/ament_cmake_core/package.cmake)
+[2.157s]   returned error code 1
+[2.157s] Call Stack (most recent call first):
+[2.157s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[2.157s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package.cmake:63 (ament_package_xml)
+[2.157s]   CMakeLists.txt:19 (ament_package)
+[2.157s] 
+[2.157s] [0m
+[2.157s] -- Configuring incomplete, errors occurred!
+[2.163s] Invoked command in '/home/siyuanzhang/Construction_Robot/ros2_ws/build/01_demo' returned '1': /usr/bin/cmake /home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo -DCMAKE_INSTALL_PREFIX=/home/siyuanzhang/Construction_Robot/ros2_ws/install/01_demo

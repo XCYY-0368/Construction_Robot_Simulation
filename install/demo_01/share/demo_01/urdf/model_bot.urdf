@@ -1,0 +1,188 @@
+<?xml version="1.0"?>
+<robot name="construction_bot">
+
+  <material name="blue"><color rgba="0.1 0.1 0.8 1"/></material>
+  <material name="black"><color rgba="0 0 0 1"/></material>
+  <material name="grey"><color rgba="0.5 0.5 0.5 1"/></material>
+
+  <link name="base_link"></link>
+
+  <joint name="chassis_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="chassis"/>
+    <origin xyz="-0.2 0 0"/>
+  </joint>
+
+  <link name="chassis">
+    <visual>
+      <origin xyz="0.4 0 0.1"/>
+      <geometry><box size="0.8 0.6 0.2"/></geometry>
+      <material name="blue"/>
+    </visual>
+    <collision>
+      <origin xyz="0.4 0 0.1"/>
+      <geometry><box size="0.8 0.6 0.2"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.4 0 0.1" rpy="0 0 0"/>
+      <mass value="20.0"/>
+      <inertia ixx="0.32" ixy="0" ixz="0" iyy="0.56" iyz="0" izz="0.72"/>
+    </inertial>
+  </link>
+
+  <!-- ===== 后驱动轮（左/右）===== -->
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="left_wheel"/>
+    <origin xyz="0 0.35 0" rpy="-1.5708 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <link name="left_wheel">
+    <visual>
+      <geometry><cylinder radius="0.1" length="0.08"/></geometry>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <geometry><cylinder radius="0.1" length="0.08"/></geometry>
+    </collision>
+    <inertial>
+      <mass value="1.0"/>
+      <inertia ixx="0.0030" ixy="0" ixz="0" iyy="0.0030" iyz="0" izz="0.0050"/>
+    </inertial>
+  </link>
+
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="right_wheel"/>
+    <origin xyz="0 -0.35 0" rpy="1.5708 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <link name="right_wheel">
+    <visual>
+      <geometry><cylinder radius="0.1" length="0.08"/></geometry>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <geometry><cylinder radius="0.1" length="0.08"/></geometry>
+    </collision>
+    <inertial>
+      <mass value="1.0"/>
+      <inertia ixx="0.0030" ixy="0" ixz="0" iyy="0.0030" iyz="0" izz="0.0050"/>
+    </inertial>
+  </link>
+
+  <!-- ===== 前万向轮（左/右）===== -->
+  <joint name="front_left_caster_joint" type="fixed">
+    <parent link="chassis"/>
+    <child link="front_left_caster_wheel"/>
+    <origin xyz="0.6 0.2 0"/>
+  </joint>
+
+  <link name="front_left_caster_wheel">
+    <visual>
+      <geometry><sphere radius="0.1"/></geometry>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <geometry><sphere radius="0.1"/></geometry>
+    </collision>
+    <inertial>
+      <mass value="0.4"/>
+      <inertia ixx="0.0016" ixy="0" ixz="0" iyy="0.0016" iyz="0" izz="0.0016"/>
+    </inertial>
+  </link>
+
+  <joint name="front_right_caster_joint" type="fixed">
+    <parent link="chassis"/>
+    <child link="front_right_caster_wheel"/>
+    <origin xyz="0.6 -0.2 0"/>
+  </joint>
+
+  <link name="front_right_caster_wheel">
+    <visual>
+      <geometry><sphere radius="0.1"/></geometry>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <geometry><sphere radius="0.1"/></geometry>
+    </collision>
+    <inertial>
+      <mass value="0.4"/>
+      <inertia ixx="0.0016" ixy="0" ixz="0" iyy="0.0016" iyz="0" izz="0.0016"/>
+    </inertial>
+  </link>
+
+  <!-- ===== 激光雷达 link + joint（不能缺！）===== -->
+  <joint name="lidar_joint" type="fixed">
+    <parent link="chassis"/>
+    <child link="lidar_link"/>
+    <origin xyz="0.4 0 0.3" rpy="0 0 0"/>
+  </joint>
+
+  <link name="lidar_link">
+    <visual>
+      <geometry><cylinder radius="0.1" length="0.08"/></geometry>
+      <material name="grey"/>
+    </visual>
+  </link>
+
+  <!-- ===== Gazebo 摩擦系数 ===== -->
+  <gazebo reference="left_wheel">
+    <mu1>1.0</mu1><mu2>1.0</mu2>
+  </gazebo>
+  <gazebo reference="right_wheel">
+    <mu1>1.0</mu1><mu2>1.0</mu2>
+  </gazebo>
+  <gazebo reference="front_left_caster_wheel">
+    <mu1>0.01</mu1><mu2>0.01</mu2>
+  </gazebo>
+  <gazebo reference="front_right_caster_wheel">
+    <mu1>0.01</mu1><mu2>0.01</mu2>
+  </gazebo>
+
+  <!-- ===== 激光雷达传感器（只保留一段）===== -->
+  <gazebo reference="lidar_link">
+    <sensor name="gpu_lidar" type="gpu_lidar">
+      <always_on>true</always_on>
+      <visualize>true</visualize>
+      <update_rate>10</update_rate>
+      <gz_frame_id>lidar_link</gz_frame_id>
+      <topic>scan</topic>
+      <ray>
+        <scan>
+          <horizontal>
+            <samples>640</samples>
+            <min_angle>-3.14</min_angle>
+            <max_angle>3.14</max_angle>
+          </horizontal>
+          <vertical>
+            <samples>16</samples>
+            <min_angle>-0.26</min_angle>
+            <max_angle>0.26</max_angle>
+          </vertical>
+        </scan>
+        <range>
+          <min>0.1</min>
+          <max>10.0</max>
+        </range>
+      </ray>
+    </sensor>
+  </gazebo>
+
+  <!-- ===== 差速驱动插件 ===== -->
+  <gazebo>
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
+      <left_joint>left_wheel_joint</left_joint>
+      <right_joint>right_wheel_joint</right_joint>
+      <wheel_separation>0.70</wheel_separation>
+      <wheel_radius>0.1</wheel_radius>
+      <topic>cmd_vel</topic>
+      <odom_topic>odom</odom_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_link</child_frame_id>
+    </plugin>
+  </gazebo>
+
+</robot>

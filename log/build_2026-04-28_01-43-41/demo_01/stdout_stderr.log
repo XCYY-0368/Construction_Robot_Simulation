@@ -1,0 +1,32 @@
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01
+-- Install configuration: ""
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/launch
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/launch/display_robot.launch.py
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/urdf
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/urdf/model_bot.urdf
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/worlds
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/worlds/01construction_site.world
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models/01my_custom_floor
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models/01my_custom_floor/meshes
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models/01my_custom_floor/meshes/world_map.stl
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models/01my_custom_floor/model.sdf
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models/01my_custom_floor/model.config
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/ament_index/resource_index/package_run_dependencies/demo_01
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/ament_index/resource_index/parent_prefix_path/demo_01
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/environment/ament_prefix_path.sh
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/environment/ament_prefix_path.dsv
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/environment/path.sh
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/environment/path.dsv
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/local_setup.bash
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/local_setup.sh
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/local_setup.zsh
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/local_setup.dsv
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/package.dsv
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/ament_index/resource_index/packages/demo_01
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/cmake/demo_01Config.cmake
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/cmake/demo_01Config-version.cmake
+-- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/package.xml

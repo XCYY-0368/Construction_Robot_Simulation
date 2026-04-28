@@ -1,0 +1,2 @@
+Invoking command in '/home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01': /usr/bin/cmake /home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo -DCMAKE_INSTALL_PREFIX=/home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01
+Invoked command in '/home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01' returned '1': /usr/bin/cmake /home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo -DCMAKE_INSTALL_PREFIX=/home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01

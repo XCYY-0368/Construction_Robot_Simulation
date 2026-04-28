@@ -1,0 +1,32 @@
+[0.010s] Invoking command in '/home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception:/opt/ros/jazzy /usr/bin/cmake --build /home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01 -- -j12 -l12
+[0.045s] Invoked command in '/home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception:/opt/ros/jazzy /usr/bin/cmake --build /home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01 -- -j12 -l12
+[0.053s] Invoking command in '/home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception:/opt/ros/jazzy /usr/bin/cmake --install /home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01
+[0.059s] -- Install configuration: ""
+[0.060s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/launch
+[0.060s] -- Installing: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/launch/display_robot.launch.py
+[0.060s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/urdf
+[0.060s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/urdf/model_bot.urdf
+[0.060s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/worlds
+[0.060s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/worlds/01construction_site.world
+[0.060s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models
+[0.060s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models/01my_custom_floor
+[0.060s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models/01my_custom_floor/meshes
+[0.061s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models/01my_custom_floor/meshes/world_map.stl
+[0.061s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models/01my_custom_floor/model.sdf
+[0.061s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/models/01my_custom_floor/model.config
+[0.061s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/ament_index/resource_index/package_run_dependencies/demo_01
+[0.061s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/ament_index/resource_index/parent_prefix_path/demo_01
+[0.062s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/environment/ament_prefix_path.sh
+[0.062s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/environment/ament_prefix_path.dsv
+[0.063s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/environment/path.sh
+[0.063s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/environment/path.dsv
+[0.063s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/local_setup.bash
+[0.064s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/local_setup.sh
+[0.064s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/local_setup.zsh
+[0.065s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/local_setup.dsv
+[0.065s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/package.dsv
+[0.066s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/ament_index/resource_index/packages/demo_01
+[0.066s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/cmake/demo_01Config.cmake
+[0.066s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/cmake/demo_01Config-version.cmake
+[0.067s] -- Up-to-date: /home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01/share/demo_01/package.xml
+[0.067s] Invoked command in '/home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception:/opt/ros/jazzy /usr/bin/cmake --install /home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01

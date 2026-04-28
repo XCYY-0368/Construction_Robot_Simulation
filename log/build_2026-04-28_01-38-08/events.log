@@ -1,0 +1,70 @@
+[0.000000] (-) TimerEvent: {}
+[0.000951] (-) JobUnselected: {'identifier': 'lidar_perception'}
+[0.001161] (demo_01) JobQueued: {'identifier': 'demo_01', 'dependencies': OrderedDict()}
+[0.001353] (demo_01) JobStarted: {'identifier': 'demo_01'}
+[0.006951] (demo_01) JobProgress: {'identifier': 'demo_01', 'progress': 'cmake'}
+[0.007612] (demo_01) Command: {'cmd': ['/usr/bin/cmake', '/home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo', '-DCMAKE_INSTALL_PREFIX=/home/siyuanzhang/Construction_Robot/ros2_ws/install/demo_01'], 'cwd': '/home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01', 'env': OrderedDict({'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'siyuanzhang', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIT_ASKPASS': '/home/siyuanzhang/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/siyuanzhang', 'OLDPWD': '/home/siyuanzhang/Construction_Robot/ros2_ws', 'TERM_PROGRAM_VERSION': '1.117.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-5eaa387c-c6f1-4fe3-8c8c-54354bab8413.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/siyuanzhang/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/siyuanzhang/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/node', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/siyuanzhang/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'Ubuntu', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/siyuanzhang/Construction_Robot/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'siyuanzhang', 'NAME': 'Code', 'WSL_INTEROP': '/run/WSL/717_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/home/siyuanzhang/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/bin/remote-cli:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_2.6.3.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files (x86)/Common Files/Intel/Shared Libraries/redist/intel64_win/compiler:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Bandizip/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Users/siyuanzhang/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/siyuanzhang/AppData/Local/Programs/Microsoft VS Code/bin:/snap/bin:/home/siyuanzhang/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/siyuanzhang/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-e49f8b92a385b123.txt', 'LANG': 'en_US.UTF-8', 'PYTHONSTARTUP': '/home/siyuanzhang/.vscode-server/data/User/workspaceStorage/cbe41cee01d5fdb29ba67f6f36ee6255/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-ecdd0fd5d7.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/siyuanzhang/Construction_Robot/ros2_ws/install/lidar_perception/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': 'ELECTRON_RUN_AS_NODE/w:'}), 'shell': False}
+[0.023567] (demo_01) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099724] (-) TimerEvent: {}
+[0.200409] (-) TimerEvent: {}
+[0.271249] (demo_01) StderrLine: {'line': b"Error parsing '/home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo/package.xml':\n"}
+[0.300506] (-) TimerEvent: {}
+[0.400784] (-) TimerEvent: {}
+[0.501163] (-) TimerEvent: {}
+[0.601424] (-) TimerEvent: {}
+[0.701715] (-) TimerEvent: {}
+[0.802038] (-) TimerEvent: {}
+[0.902345] (-) TimerEvent: {}
+[1.002863] (-) TimerEvent: {}
+[1.103239] (-) TimerEvent: {}
+[1.203515] (-) TimerEvent: {}
+[1.303763] (-) TimerEvent: {}
+[1.404068] (-) TimerEvent: {}
+[1.504355] (-) TimerEvent: {}
+[1.604650] (-) TimerEvent: {}
+[1.673869] (demo_01) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.674112] (demo_01) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 610, in parse_package_string\n'}
+[1.674469] (demo_01) StderrLine: {'line': b'    root = dom.parseString(data)\n'}
+[1.674789] (demo_01) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.675003] (demo_01) StderrLine: {'line': b'  File "/usr/lib/python3.12/xml/dom/minidom.py", line 1995, in parseString\n'}
+[1.675080] (demo_01) StderrLine: {'line': b'    return expatbuilder.parseString(string)\n'}
+[1.675157] (demo_01) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.675226] (demo_01) StderrLine: {'line': b'  File "/usr/lib/python3.12/xml/dom/expatbuilder.py", line 922, in parseString\n'}
+[1.675268] (demo_01) StderrLine: {'line': b'    return builder.parseString(string)\n'}
+[1.675302] (demo_01) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.675333] (demo_01) StderrLine: {'line': b'  File "/usr/lib/python3.12/xml/dom/expatbuilder.py", line 220, in parseString\n'}
+[1.675363] (demo_01) StderrLine: {'line': b'    parser.Parse(string, True)\n'}
+[1.675392] (demo_01) StderrLine: {'line': b'xml.parsers.expat.ExpatError: not well-formed (invalid token): line 3, column 16\n'}
+[1.675425] (demo_01) StderrLine: {'line': b'\n'}
+[1.675456] (demo_01) StderrLine: {'line': b'During handling of the above exception, another exception occurred:\n'}
+[1.675486] (demo_01) StderrLine: {'line': b'\n'}
+[1.675516] (demo_01) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.675550] (demo_01) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>\n'}
+[1.675580] (demo_01) StderrLine: {'line': b'    main()\n'}
+[1.675609] (demo_01) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main\n'}
+[1.675638] (demo_01) StderrLine: {'line': b'    raise e\n'}
+[1.675667] (demo_01) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main\n'}
+[1.675697] (demo_01) StderrLine: {'line': b'    package = parse_package_string(\n'}
+[1.675726] (demo_01) StderrLine: {'line': b'              ^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.675756] (demo_01) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 612, in parse_package_string\n'}
+[1.675784] (demo_01) StderrLine: {'line': b"    raise InvalidPackage('The manifest contains invalid XML:\\n%s' % ex, filename)\n"}
+[1.675812] (demo_01) StderrLine: {'line': b"catkin_pkg.package.InvalidPackage: Error(s) in package '/home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo/package.xml':\n"}
+[1.675841] (demo_01) StderrLine: {'line': b'The manifest contains invalid XML:\n'}
+[1.675870] (demo_01) StderrLine: {'line': b'not well-formed (invalid token): line 3, column 16\n'}
+[1.704748] (-) TimerEvent: {}
+[1.706136] (demo_01) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[1.706444] (demo_01) StderrLine: {'line': b'  execute_process(/usr/bin/python3\n'}
+[1.706734] (demo_01) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[1.706835] (demo_01) StderrLine: {'line': b'  /home/siyuanzhang/Construction_Robot/ros2_ws/src/01_demo/package.xml\n'}
+[1.706901] (demo_01) StderrLine: {'line': b'  /home/siyuanzhang/Construction_Robot/ros2_ws/build/demo_01/ament_cmake_core/package.cmake)\n'}
+[1.706957] (demo_01) StderrLine: {'line': b'  returned error code 1\n'}
+[1.707012] (demo_01) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.707100] (demo_01) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[1.707173] (demo_01) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package.cmake:63 (ament_package_xml)\n'}
+[1.707276] (demo_01) StderrLine: {'line': b'  CMakeLists.txt:19 (ament_package)\n'}
+[1.707401] (demo_01) StderrLine: {'line': b'\n'}
+[1.707507] (demo_01) StderrLine: {'line': b'\x1b[0m\n'}
+[1.707592] (demo_01) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.710001] (demo_01) CommandEnded: {'returncode': 1}
+[1.710637] (demo_01) JobEnded: {'identifier': 'demo_01', 'rc': 1}
+[1.721396] (-) EventReactorShutdown: {}
